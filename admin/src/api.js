@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const baseURL = import.meta.env.PROD
-    ? 'https://suheer-portfolio-api.onrender.com/api'
+    ? 'https://alvynex-api.onrender.com/api'
     : '/api';
 
 const api = axios.create({ baseURL });

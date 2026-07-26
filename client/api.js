@@ -6,7 +6,7 @@
  */
 
 const API = {
-    baseUrl: window.location.hostname === 'localhost' ? 'http://localhost:5000' : 'https://suheer-portfolio-api.onrender.com',
+    baseUrl: window.location.hostname === 'localhost' ? 'http://localhost:5000' : 'https://alvynex-api.onrender.com',
 
     async _fetch(path) {
         try {
