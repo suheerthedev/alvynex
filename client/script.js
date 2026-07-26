@@ -184,7 +184,7 @@ function renderFooter(personal) {
 
     document.getElementById('footer-socials').innerHTML = socials;
 
-    const navLogoText = personal.shortName || 'ALVYNEX';
+    const navLogoText = personal.shortName || 'ALVYNX';
     document.getElementById('nav-logo').innerHTML = `${navLogoText}<span class="logo-dot">.</span>`;
     document.getElementById('footer-logo').innerHTML = `${navLogoText}<span class="logo-dot">.</span>`;
 }

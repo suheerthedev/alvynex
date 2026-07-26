@@ -9,10 +9,10 @@ const sectionConfigSchema = new mongoose.Schema({
 
 const siteSettingsSchema = new mongoose.Schema({
     accentColor: { type: String, default: '#00e5ff' },
-    footerText: { type: String, default: 'Alvynex. All rights reserved.' },
-    seoTitle: { type: String, default: 'Alvynex | B2B SaaS Video Editing Agency' },
-    seoDescription: { type: String, default: 'Alvynex makes launch videos for virality and demo videos for conversions — built for B2B SaaS companies.' },
-    calendlyUrl: { type: String, default: 'https://calendly.com/alvynex/intro-call' },
+    footerText: { type: String, default: 'Alvynx. All rights reserved.' },
+    seoTitle: { type: String, default: 'Alvynx | B2B SaaS Video Editing Agency' },
+    seoDescription: { type: String, default: 'Alvynx makes launch videos for virality and demo videos for conversions — built for B2B SaaS companies.' },
+    calendlyUrl: { type: String, default: 'https://calendly.com/alvynx/intro-call' },
     sectionOrder: { type: [String], default: ['hero', 'work', 'impact', 'process', 'testimonials', 'offers', 'faq', 'booking'] },
     sections: {
         hero: { type: sectionConfigSchema, default: () => ({ enabled: true, showGradient: true, gradientColor: '#00e5ff', gradientPosition: 'center' }) },

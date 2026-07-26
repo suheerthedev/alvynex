@@ -9,23 +9,23 @@
 const PORTFOLIO = {
     // ─── Company Info ────────────────────────────────────
     personal: {
-        name: "Alvynex",
-        shortName: "ALVYNEX",
+        name: "Alvynx",
+        shortName: "ALVYNX",
         title: "B2B SaaS Video Editing Agency",
-        email: "hello@alvynex.com",
+        email: "hello@alvynx.com",
         phone: "+1 000-000-0000",
         location: "Remote / Worldwide",
-        instagram: "https://instagram.com/alvynex",
-        youtube: "https://youtube.com/@alvynex",
-        twitter: "https://twitter.com/alvynex",
-        linkedin: "https://linkedin.com/company/alvynex",
+        instagram: "https://instagram.com/alvynx",
+        youtube: "https://youtube.com/@alvynx",
+        twitter: "https://twitter.com/alvynx",
+        linkedin: "https://linkedin.com/company/alvynx",
     },
 
     // ─── Hero Section ────────────────────────────────────
     hero: {
         greeting: "B2B SaaS Video Production",
         title: 'We make <em>launch</em> videos for virality &amp; <em>demo</em> videos for conversions.',
-        subtitle: "Alvynex helps SaaS companies turn feature launches and product walkthroughs into videos that convert — from script to final cut.",
+        subtitle: "Alvynx helps SaaS companies turn feature launches and product walkthroughs into videos that convert — from script to final cut.",
         videoUrl: "",
     },
 
@@ -65,11 +65,11 @@ const PORTFOLIO = {
     // ─── Testimonials ────────────────────────────────────
     testimonials: [
         { quote: "Our launch video blew up and we didn't even have to promote it ourselves — 60k+ views in the first week.", name: "Placeholder Name", role: "Founder, Placeholder SaaS", avatar: "" },
-        { quote: "Explaining our product used to take a 10-minute call. Now I just send the Alvynex video and replies roll in.", name: "Placeholder Name", role: "Founder, Placeholder App", avatar: "" },
+        { quote: "Explaining our product used to take a 10-minute call. Now I just send the Alvynx video and replies roll in.", name: "Placeholder Name", role: "Founder, Placeholder App", avatar: "" },
         { quote: "Elite-level storytelling with zero handholding needed on our end. It's amazing how easy they made it look.", name: "Placeholder Name", role: "Head of Growth, Placeholder Inc.", avatar: "" },
-        { quote: "Our product is genuinely hard to explain. Alvynex took the chaos and turned it into something people actually watch to the end.", name: "Placeholder Name", role: "Co-founder, Placeholder Labs", avatar: "" },
+        { quote: "Our product is genuinely hard to explain. Alvynx took the chaos and turned it into something people actually watch to the end.", name: "Placeholder Name", role: "Co-founder, Placeholder Labs", avatar: "" },
         { quote: "We've worked with the team a few times now — never missed a deadline, and every video felt like they understood our brand.", name: "Placeholder Name", role: "Marketing Lead, Placeholder Co.", avatar: "" },
-        { quote: "Crypto meets AI isn't easy to market, but Alvynex made it click for our audience.", name: "Placeholder Name", role: "Digital Entrepreneur", avatar: "" },
+        { quote: "Crypto meets AI isn't easy to market, but Alvynx made it click for our audience.", name: "Placeholder Name", role: "Digital Entrepreneur", avatar: "" },
     ],
 
     // ─── Offers / Pricing ────────────────────────────────
