@@ -13,10 +13,6 @@ app.use(cors({
     origin: [
         process.env.CLIENT_URL,
         process.env.ADMIN_URL,
-        'https://suheer.com',
-        'https://www.suheer.com',
-        'https://admin.suheer.com',
-        'https://admin-two-gold-88.vercel.app',
     ].filter(Boolean),
     credentials: true,
 }));
